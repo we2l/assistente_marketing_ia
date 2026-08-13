@@ -1,0 +1,12 @@
+[project]
+name = "assistente-marketing-api"
+version = "0.1.0"
+description = "API do assistente de marketing IA"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "langchain>=0.2.0",
+    "langchain-openai>=0.1.0",
+    "python-dotenv>=1.0.0",
+]

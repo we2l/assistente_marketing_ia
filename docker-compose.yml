@@ -1,0 +1,19 @@
+services:
+  api:
+    build: ./api
+    ports:
+      - "7600:7600"
+    env_file:
+      - ./api/.env
+    volumes:
+      - ./api:/app
+    restart: unless-stopped
+
+  front:
+    build: ./front
+    ports:
+      - "7601:7601"
+    volumes:
+      - ./front:/app
+      - /app/node_modules
+    restart: unless-stopped
